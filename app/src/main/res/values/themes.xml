@@ -1,9 +1,48 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Follows the system light/dark setting automatically (DayNight). -->
+    <style name="Theme.Grocery" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/app_control</item>
+        <item name="colorOnPrimary">@color/app_on_control</item>
+        <item name="colorSecondary">@color/app_control</item>
+        <item name="colorOnSecondary">@color/app_on_control</item>
+        <item name="colorSurface">@color/app_surface</item>
+        <item name="colorOnSurface">@color/app_text</item>
+        <item name="android:colorBackground">@color/app_background</item>
+        <item name="colorOnBackground">@color/app_text</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_nav_background</item>
+        <item name="android:windowLightStatusBar">@bool/light_status</item>
+        <item name="android:textColorPrimary">@color/app_text</item>
+        <item name="android:textColorSecondary">@color/app_text_secondary</item>
+        <item name="materialButtonStyle">@style/Widget.Grocery.Button</item>
+        <item name="textInputStyle">@style/Widget.Grocery.TextInput</item>
     </style>
 
-    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+    <style name="Theme.Grocery.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/app_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_goober_288px_smaller</item>
+        <item name="postSplashScreenTheme">@style/Theme.Grocery</item>
+    </style>
+
+    <style name="Widget.Grocery.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/app_accent</item>
+        <item name="android:textColor">@color/app_on_accent</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.Grocery.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/app_text_secondary</item>
+        <item name="android:textColor">@color/app_text</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.Grocery.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/app_control</item>
+        <item name="hintTextColor">@color/app_control</item>
+        <item name="android:textColorHint">@color/app_text_secondary</item>
+    </style>
+
 </resources>

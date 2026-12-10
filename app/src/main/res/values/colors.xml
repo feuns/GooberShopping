@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Palette from the swatch -->
+    <color name="palette_lightest_green">#C9CEBD</color>
+    <color name="palette_light_background">#B2BCAA</color>
+    <color name="palette_darker_green">#838E83</color>
+    <color name="palette_light_brown">#6C6061</color>
+    <color name="palette_dark_background">#64403E</color>
+    <color name="palette_accent">#BF4E30</color>
+    <color name="palette_white">#FFFFFF</color>
+
+    <!-- Semantic colours: LIGHT theme (dark overrides live in values-night) -->
+    <color name="app_background">@color/palette_light_background</color>
+    <color name="app_surface">@color/palette_lightest_green</color>
+    <color name="app_text">@color/palette_dark_background</color>
+    <color name="app_text_secondary">@color/palette_light_brown</color>
+    <color name="app_nav_background">@color/palette_lightest_green</color>
+    <color name="app_nav_active">@color/palette_accent</color>
+    <color name="app_nav_inactive">@color/palette_light_brown</color>
+    <color name="app_nav_pressed">@color/palette_dark_background</color>
+    <color name="app_control">@color/palette_accent</color>
+    <color name="app_on_control">@color/palette_white</color>
+    <color name="app_accent">@color/palette_accent</color>
+    <color name="app_on_accent">@color/palette_white</color>
+    <color name="app_divider">@color/palette_darker_green</color>
 </resources>
