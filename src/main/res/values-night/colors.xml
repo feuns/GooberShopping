@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic colours: DARK theme overrides -->
+    <color name="app_background">#141816</color>
+    <color name="app_surface">#1F2622</color>
+    <color name="app_text">#F0F5F2</color>
+    <color name="app_text_secondary">#9AA8A0</color>
+    <color name="app_nav_background">#141816</color>
+    <color name="app_nav_active">#E85A38</color>
+    <color name="app_nav_inactive">#9AA8A0</color>
+    <color name="app_nav_pressed">#27302B</color>
+    <color name="app_control">#E85A38</color>
+    <color name="app_on_control">#FFFFFF</color>
+    <color name="app_accent">#E85A38</color>
+    <color name="app_on_accent">#FFFFFF</color>
+    <color name="app_divider">#2E3B33</color>
+</resources>
