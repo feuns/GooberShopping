@@ -39,7 +39,7 @@ If you're on mobile right now, simply switch to the 'apk' branch, download the r
 
 If you're on PC, scan the QR code below on your mobile device. It will take you directly to the 'apk' branch. Follow the steps above from there.
 
-<img width="321" height="327" alt="image" src="https://github.com/user-attachments/assets/9b787678-182b-4f25-8f54-18e5170acdeb" />
+<img width="307" height="317" alt="image" src="https://github.com/user-attachments/assets/3dd59e8a-a5f4-4a22-bed8-ad888c39f6ab" />
 
 ---
 
