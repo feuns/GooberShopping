@@ -4,12 +4,11 @@
 
 * **Target Audience:** Households, families, and flatmates sharing groceries and meal planning.
 * **Tech Stack:** Java 11, AndroidX, Material Design 3, Gradle 9.6, AGP 9.4.1, and GitHub Contents API.
+  
 ---
 
 ### Origin & Motivation
 Goober Shopping was created to solve a daily household problem: keeping a synchronized grocery list without relying on third-party commercial apps loaded with ads, subscription paywalls, or aggressive user tracking. Building it provided a practical exercise in mobile development, offline-first data architecture, and privacy-conscious design.
-
----
 
 #### Features
 - Shared Shopping Lists
@@ -33,17 +32,16 @@ Goober Shopping was created to solve a daily household problem: keeping a synchr
 
 ---
 
-
-## Privacy, Credentials & Security Notice
+### Privacy, Credentials & Security Notice
 
 Goober Shopping is designed to give you direct ownership of your data without intermediate cloud providers.
 
-### Data Storage & Transmission
+#### Data Storage & Transmission
 - **Local Storage:** Lists, recipes, and receipt metadata are stored in app-private JSON files (`local-data.json`), and receipt photos are saved in `getFilesDir()/receipt-images/`.
 - **Remote Storage:** Synchronized files (`lists/*.json`, `recipes/*.json`, `receipts/*.json`, `images/*.jpg`) are stored inside your designated private GitHub repository.
 - **Network Traffic:** All network communication goes directly to official GitHub API endpoints (`https://api.github.com`) over TLS/HTTPS. No analytics, tracking, or intermediate servers are used.
 
-### Access Token Storage & Security
+#### Access Token Storage & Security
 - **Storage Method:** Your GitHub Personal Access Token (PAT) is stored locally in standard Android `SharedPreferences` (`grocery_prefs.xml`). Note that unencrypted `SharedPreferences` can be read on rooted devices or via device backups.
 - **Token Scoping Best Practices:**
   - **Never share or commit your token.**
@@ -51,7 +49,7 @@ Goober Shopping is designed to give you direct ownership of your data without in
 
 ---
 
-## Setting Up GitHub Cloud Sync
+### Setting Up GitHub Cloud Sync
 
 To sync shopping lists and receipts between devices:
 
@@ -69,10 +67,9 @@ To sync shopping lists and receipts between devices:
 
 ---
 
+### Building & Installation
 
-## Building & Installation
-
-### Option A: Build from Source (Recommended)
+#### Option A: Build from Source (Recommended)
 1. Clone the repository:
    ```bash
    git clone https://github.com/your-username/GooberShopping.git
@@ -87,7 +84,7 @@ To sync shopping lists and receipts between devices:
    adb install app/build/outputs/apk/debug/app-debug.apk
    ```
 
-### Option B: Pre-built APK Installation
+#### Option B: Pre-built APK Installation
 If downloading a pre-built APK file directly onto your device:
 1. Download the APK file onto your Android device.
 2. Open the file to begin installation. Android will prompt you to grant "Install Unknown Apps" permission for your browser or file manager.
@@ -95,7 +92,7 @@ If downloading a pre-built APK file directly onto your device:
 
 ---
 
-## Technical Specifications
+### Technical Specifications
 
 - **Language:** Java 11 (App source), Kotlin (Gradle build scripts)
 - **Minimum SDK:** API 24 (Android 7.0)
@@ -105,7 +102,7 @@ If downloading a pre-built APK file directly onto your device:
 
 ---
 
-## Contact & Feedback
+### Contact & Feedback
 
 If you encounter any issues or have questions, feel free to get in touch at `natmiko@proton.me`.
 
