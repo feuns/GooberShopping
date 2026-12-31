@@ -1,6 +1,5 @@
 # Goober Shopping App!
-Are you constantly forgetting your shopping list? Well, we have, *a lot*.
-Introducing Goober Shopping, a mobile shopping list. The reason for making this (and not downloading one off the app store) was mainly to practice mobile development, but also privacy.
+Are you constantly forgetting your shopping list? Well, we have, *a lot*. The reason for making this (and not downloading one off the app store) was mainly to practice mobile development, but also privacy.
 Every app I download off the app store isn't truly private, you have to tick through endless vendors just to get to basic functions, no more!
 
 ---
